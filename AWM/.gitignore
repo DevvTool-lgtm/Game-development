@@ -1,0 +1,12 @@
+# Blender backup and temporary files
+*.blend1
+*.blend@
+*.blend2
+*.tmp
+*.log
+
+# Python/editor caches
+__pycache__/
+.cache/
+.DS_Store
+Thumbs.db
